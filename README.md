@@ -5,13 +5,15 @@
 We sharpen Zhu and Wang’s Corollary 2 for Cazenave’s Conjecture 4 (arXiv:2611.03879v1, §7, p. 11, #112951), proved in Cazenave’s Theorem 35 in v2. For a connected simple graph on at least three vertices, the excess of its adjacency spectral radius over its Randić index is at most (μ₂ − 1)/2, where μ₂ is its second-largest Laplacian eigenvalue. Adding two bounds on the squared spectral radius gives the factor 1/2. Stars give equality and complete graphs show optimality.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25453928](https://doi.org/10.5281/zenodo.25453928)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25453927](https://doi.org/10.5281/zenodo.25453927)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [op-cazenave2611c4](https://mathesis-omega-research.apps.chrono-ai.fun/papers/op-cazenave2611c4?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). A sharp coefficient for Cazenave's Conjecture 4 extending the bound of Zhu and Wang. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/op-cazenave2611c4?version=2
+Haobo Ma, Wenlin Zhang (2026). A sharp coefficient for Cazenave's Conjecture 4 extending the bound of Zhu and Wang. Mathesis, version 2. https://doi.org/10.5281/zenodo.25453928
 
 ## Statement progress
 
