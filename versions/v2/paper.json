@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 58157,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "11405cc206c93d6b827142fb1163d01413cc5399c1721644e67543a3a4acf7e8",
+      "sha256": "11405cc206c93d6b827142fb1163d01413cc5399c1721644e67543a3a4acf7e8"
+    },
+    "source": {
+      "bytes": 7696,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "1da3f829badc73cf8ed1750edcbbf91fc73b31a82df5ca3195c71f32c779d0e3",
+      "sha256": "1da3f829badc73cf8ed1750edcbbf91fc73b31a82df5ca3195c71f32c779d0e3"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We sharpen Zhu and Wang’s Corollary 2 for Cazenave’s Conjecture 4 (arXiv:2611.03879v1, §7, p. 11, #112951), proved in Cazenave’s Theorem 35 in v2. For a connected simple graph on at least three vertices, the excess of its adjacency spectral radius over its Randić index is at most (μ₂ − 1)/2, where μ₂ is its second-largest Laplacian eigenvalue. Adding two bounds on the squared spectral radius gives the factor 1/2. Stars give equality and complete graphs show optimality.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "d3e19fff631e9776ff41e554768b76ffc5314f68",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/d3e19fff631e9776ff41e554768b76ffc5314f68/D5/S3/Combinatorics/SpectralGraph/CazenaveRandicSpectralBound.lean#L330"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 58157,
+      "sha256": "11405cc206c93d6b827142fb1163d01413cc5399c1721644e67543a3a4acf7e8",
+      "url": "/api/v1/collected-papers/op-cazenave2611c4/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-20T14:23:09.048734279Z",
+    "record": "op-cazenave2611c4",
+    "repository_name": "10.5281-zenodo.25453927-a-sharp-coefficient-for-cazenave-s-conjecture-4-extending-the-bound-of-zhu",
+    "source": {
+      "bytes": 7696,
+      "sha256": "1da3f829badc73cf8ed1750edcbbf91fc73b31a82df5ca3195c71f32c779d0e3",
+      "url": "/api/v1/collected-papers/op-cazenave2611c4/files/source?version=2"
+    },
+    "title": "A sharp coefficient for Cazenave's Conjecture 4 extending the bound of Zhu and Wang",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-20T14:23:09.048734279Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "op-cazenave2611c4"
+  }
+}

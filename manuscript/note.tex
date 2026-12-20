@@ -1,0 +1,199 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={A sharp coefficient for Cazenave's Conjecture 4 extending the bound of Zhu and Wang},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Adjacency and Laplacian eigenvalues; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{A sharp coefficient for Cazenave's Conjecture~4\\
+extending the bound of Zhu and Wang}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{19 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We sharpen Zhu and Wang's bound (6 December 2026, \cite[Cor.~2]{zw})
+for Cazenave's Conjecture~4 (arXiv:2611.03879v1, \S7, p.~11, \#112951),
+proved by Cazenave (5 December 2026, \cite[Thm.~35]{v2}).
+For connected simple graphs on at least three vertices, the excess of
+the adjacency spectral radius over the Randi\'c index is at most half
+the second-largest Laplacian eigenvalue minus one half.
+Adding two bounds on the squared spectral radius gives the factor
+$1/2$. Stars give equality and complete graphs show that the factor is optimal.
+\end{abstract}
+
+\section{The inequality}
+Let $G=(V,E)$ be a finite simple undirected connected graph with $n\ge2$
+vertices and $m$ edges. Write $d_x$ for the degree of $x$, and $\Delta$
+and $d$ for the two largest degrees, counted with repetition.
+Let $\lambda_1$ be the largest eigenvalue of the adjacency matrix $A$
+and $\mu_2$ the second-largest eigenvalue, with multiplicity, of the
+ordinary Laplacian $L=\operatorname{diag}(d_x)-A$.
+Duhamel and Cazenave's corpus \cite{corpus} and Cazenave's Conjecture~4
+\cite[\S7, p.~11]{v1} give the proposed bound
+\[
+ \lambda_1\le R+\mu_2,\qquad
+ R=\sum_{\{x,y\}\in E}(d_xd_y)^{-1/2}.
+\]
+Cazenave proves it in \cite[pp.~26--27]{v2}. For $n\ge3$, Zhu and Wang
+\cite[pp.~1--2]{zw} bound $\lambda_1-\mu_2$ by $\sqrt{\Delta}-1$
+and deduce $\lambda_1-R\le\mu_2-1$. We halve the latter bound by
+retaining the edge count in the estimate for $R$.
+
+\begin{theorem}\label{thm:main}
+For $n\ge3$,
+\begin{equation}\label{chain}
+ \lambda_1-R\le\frac{d-1}{2}\le\frac{\mu_2-1}{2}.
+\end{equation}
+Equality in the first inequality holds precisely for stars and complete
+graphs. Equality between the two ends holds precisely for stars.
+The least constant $c$ such that $\lambda_1-R\le c(\mu_2-1)$
+for all these graphs is $1/2$.
+\end{theorem}
+
+\section{Proof}
+\begin{proof}
+Put $\lambda=\lambda_1>0$. We first establish the inequalities of
+Favaron, Mah\'eo and Sacl\'e and of Hong
+\cite[Theorems~2 and~3, p.~14]{v2}:
+\begin{equation}\label{edges}
+ m\le\lambda R,\qquad \lambda^2\le 2m-n+1.
+\end{equation}
+For $z_x=\sqrt{d_x}$, Rayleigh's inequality gives
+$\sum_{\{x,y\}\in E}\sqrt{d_xd_y}=z^\top Az/2\le m\lambda$.
+Multiplying the sum by $R$ gives at least $m^2$ by Cauchy--Schwarz.
+For the other bound, the row sum of $A^2$ at $x$ is
+\[
+ \sum_{y\sim x}d_y
+ =2m-d_x-\sum_{y\ne x,\,y\not\sim x}d_y
+ \le 2m-d_x-(n-1-d_x)=2m-n+1.
+\]
+Multiplication of the row-sum inequality by a positive left Perron
+vector of $A$ gives the bound and forces equality in every row if
+$\lambda^2=2m-n+1$. In that case every vertex with a nonneighbor
+has degree one. Unless the graph is complete, it therefore has a leaf.
+Connectedness and $n\ge3$ force the neighbor of that leaf to have
+degree at least two, hence to be universal. Every other vertex then
+has degree one, so the graph is a star.
+
+\emph{The second adjacency estimate.} We use the two-degree case of
+Shu and Wu's bound, also given by Liu and Weng
+\cite[Theorems~1.6--1.7, p.~3]{liu-weng}:
+\begin{equation}\label{degree}
+ \lambda^2\le (d-1)\lambda+\Delta .
+\end{equation}
+Choose $u$ of degree $\Delta$ and $v\ne u$ of degree $d$.
+Let $t$ be the positive root of $t^2-(d-1)t-\Delta=0$.
+Since the polynomial at $\Delta$ is $\Delta(\Delta-d)\ge0$, we have
+$t\le\Delta$. Let $h_u=\Delta/t\ge1$ and $h_x=1$ for $x\ne u$.
+Then $(Ah)_u=\Delta=th_u$. For $x\ne u$ adjacent to $u$,
+$(Ah)_x\le d-1+\Delta/t=t$; for a nonneighbor, $(Ah)_x\le d\le t$,
+the last inequality following from $t=d-1+\Delta/t$.
+Thus $Ah\le th$. Multiplying by a positive Perron eigenvector of $A$
+gives $\lambda_1\le t$.
+
+This proves \eqref{degree}. Now add the two upper bounds on $\lambda^2$
+from \eqref{edges} and \eqref{degree}. The term $2m$ is absorbed by
+$2\lambda R$, giving
+\[
+ 2\lambda(\lambda-R)
+ \le (d-1)\lambda-(n-1-\Delta)\le(d-1)\lambda.
+\]
+Division by $2\lambda$ gives the first inequality of \eqref{chain}.
+Equality requires equality in Hong's bound, hence a star or a complete graph.
+
+\emph{The Laplacian estimate.} We give a compression proof of the
+Li--Pan inequality $\mu_2\ge d$ used in \cite[Theorem~35]{v2}.
+If $u$ and $v$ are nonadjacent, the compression of
+$L$ to their coordinate vectors is $\operatorname{diag}(\Delta,d)$,
+so the min--max principle gives $\mu_2\ge d$. If $u$ and $v$ are adjacent
+and $d=1$, the graph contains a path on three vertices. The spanning
+subgraph consisting of that path and isolated vertices has second-largest
+Laplacian eigenvalue $1$. Deleting edges decreases $L$ in the
+positive-semidefinite order, so the bound follows in this case as well.
+
+If $u$ and $v$ are adjacent and $d\ge2$, retain the edge $uv$ and exactly
+$d-1$ other edges from each of $u$ and $v$, deleting all remaining edges.
+Let $S$ be the union of the other endpoints and put $s=|S|$, so
+$1\le s\le 2(d-1)$. Compress the resulting Laplacian to the orthonormal
+vectors $e_u,e_v,\mathbf{1}_S/\sqrt{s}$. The matrix is
+\[
+ \begin{pmatrix}
+ d & -1 & -(d-1)/\sqrt{s}\\
+ -1 & d & -(d-1)/\sqrt{s}\\
+ -(d-1)/\sqrt{s}&-(d-1)/\sqrt{s}&2(d-1)/s
+ \end{pmatrix}.
+\]
+It has eigenvalue $d+1$ on $(1,-1,0)$ and a zero eigenvalue on
+$(1,1,\sqrt{s})$. The trace gives the third eigenvalue
+$(d-1)(1+2/s)\ge d$. Min--max and edge monotonicity give $\mu_2\ge d$.
+
+\emph{Equality and sharpness.} For a star, $d=1$.
+The vector with
+value $\sqrt{n-1}$ at its center and $1$ at each leaf is a positive
+adjacency eigenvector with eigenvalue $\sqrt{n-1}$. Also each edge
+contributes $1/\sqrt{n-1}$ to $R$. The Laplacian has eigenvalue $1$ on
+the $(n-2)$-dimensional space of vectors supported on the leaves with
+sum zero; its other eigenvalues are $0$ and $n$, the latter by the trace.
+Thus both inequalities are equalities. For $K_n$ we have
+$\lambda=n-1$, $R=n/2$, $d=n-1$ and $\mu_2=n$ since $A=J-I$ and
+$L=nI-J$, where $J$ is the all-ones matrix. Only the first inequality
+is an equality. Moreover
+\[
+ \frac{\lambda-R}{\mu_2-1}=\frac{n-2}{2(n-1)}\longrightarrow\frac12 ,
+\]
+which proves optimality.
+\end{proof}
+
+\begin{corollary}[Zhu and Wang {\cite[Corollary~2, p.~2]{zw}}]
+For $n\ge3$, $\lambda_1\le R+\mu_2-1$, with equality precisely for stars.
+For $n\ge2$, $\lambda_1\le R+\mu_2$, with equality precisely for $K_2$.
+\end{corollary}
+\begin{proof}
+For $n\ge3$, $\mu_2\ge d\ge1$, so $(\mu_2-1)/2\le\mu_2-1$.
+Theorem~\ref{thm:main} gives the bound and the equality condition.
+For $K_2$ the triple $(\lambda_1,R,\mu_2)$ is $(1,1,0)$.
+\end{proof}
+
+\paragraph{Proof scope.}
+The Lean theorem \href{https://github.com/the-omega-institute/trureturing/blob/d3e19fff631e9776ff41e554768b76ffc5314f68/D5/S3/Combinatorics/SpectralGraph/CazenaveRandicSpectralBound.lean#L330}{\texttt{CazenaveRandicSpectralBound.result}}
+proves $\lambda_1\le R+\mu_2$ for connected simple graphs of order at least
+two. Theorem~1 and the equality statements in Corollary~2 have written
+proofs. The accompanying program checks the inequalities and equality
+cases for orders two through five by exact arithmetic.
+
+\begin{thebibliography}{9}
+\bibitem{corpus} E.~Duhamel and T.~Cazenave,
+\emph{Spectral Graph Theory Conjecture Generation}, AAAI Workshop AI for
+Research, 2026. \href{https://www.lamsade.dauphine.fr/~cazenave/papers/SpectralGraphTheoryConjectureGeneration.pdf}{Workshop paper};
+\href{https://www.lamsade.dauphine.fr/~cazenave/papers/Conjectures.zip}{corpus}, \texttt{open.txt}, line 4459, \#112951.
+\bibitem{v1} T.~Cazenave, \emph{Lemmas and Conjectures in Spectral
+Graph Theory}, 2026. \href{https://arxiv.org/abs/2611.03879v1}{arXiv:2611.03879v1}.
+\bibitem{v2} T.~Cazenave, \emph{Lemmas and Conjectures in Spectral Graph
+Theory}, 5 December 2026. \href{https://arxiv.org/abs/2611.03879v2}{arXiv:2611.03879v2}.
+\bibitem{zw} Q.~Zhu and J.~Wang, \emph{Sharp adjacency--Laplacian bounds
+and Cazenave's Randi\'c inequality}, 6 December 2026.
+\href{https://doi.org/10.5281/zenodo.24887853}{doi:10.5281/zenodo.24887853}.
+\bibitem{liu-weng} C.-a.~Liu and C.-w.~Weng, \emph{Spectral radius and
+degree sequence of a graph}, 2012. \href{https://arxiv.org/abs/1208.1958v1}{arXiv:1208.1958v1}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.
+\end{document}

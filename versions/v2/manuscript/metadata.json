@@ -1,0 +1,23 @@
+{
+  "id": "op-cazenave2611c4",
+  "revision": 2,
+  "problem_ids": [
+    "op-cazenave2611c4"
+  ],
+  "topic": "Optimal coefficient of μ₂ − 1 in Cazenave’s adjacency–Randić inequality (#112951)",
+  "title": "A sharp coefficient for Cazenave's Conjecture 4 extending the bound of Zhu and Wang",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "We sharpen Zhu and Wang’s Corollary 2 for Cazenave’s Conjecture 4 (arXiv:2611.03879v1, §7, p. 11, #112951), proved in Cazenave’s Theorem 35 in v2. For a connected simple graph on at least three vertices, the excess of its adjacency spectral radius over its Randić index is at most (μ₂ − 1)/2, where μ₂ is its second-largest Laplacian eigenvalue. Adding two bounds on the squared spectral radius gives the factor 1/2. Stars give equality and complete graphs show optimality.",
+  "summary": "The written proof bounds λ₁ − R by (d₂ − 1)/2, where d₂ is the second-largest degree, and characterizes equality. The Lean declaration CazenaveRandicSpectralBound.result proves the original inequality λ₁ ≤ R + μ₂ for connected simple graphs of order at least two.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/d3e19fff631e9776ff41e554768b76ffc5314f68/D5/S3/Combinatorics/SpectralGraph/CazenaveRandicSpectralBound.lean#L330"
+}
